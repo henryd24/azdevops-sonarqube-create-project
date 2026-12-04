@@ -16,14 +16,14 @@
   "license": "ISC",
   "dependencies": {
     "azure-pipelines-task-lib": "^5.283.3",
-    "undici": "^8.13.0"
+    "undici": "^8.13.1"
   },
   "devDependencies": {
     "@babel/core": "^7.29.13",
     "@babel/preset-env": "^7.29.0",
     "@babel/preset-typescript": "^7.29.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/q": "^1.5.8",
     "@vercel/ncc": "^0.45.0",
     "babel-jest": "^30.5.2",
