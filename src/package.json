@@ -16,20 +16,20 @@
   "license": "ISC",
   "dependencies": {
     "azure-pipelines-task-lib": "^5.283.3",
-    "undici": "^8.14.0"
+    "undici": "^8.14.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.17",
-    "@babel/preset-env": "^7.29.17",
+    "@babel/core": "^7.29.20",
+    "@babel/preset-env": "^7.29.20",
     "@babel/preset-typescript": "^7.29.17",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/q": "^1.5.8",
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "babel-jest": "^30.5.2",
     "jest": "^30.5.2",
     "jest-fetch-mock": "^4.2.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "description": ""
 }
